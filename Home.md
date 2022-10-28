@@ -16,6 +16,10 @@ De feedback op de map daarin tegen zou ik niet weten hoe ik dat zou moeten bouwe
 
 Naast het verwerken van feedback heb ik ook de website getest op toegankelijkheid. Dit deed ik doormiddel van een Lighthouse test. De test gaf mijn website een cijfer van 75 / 100. Naast een cijfer gaf de test ook een aantal aandachtspunten om je website meer toegankelijker te maken. De aandachtpunten las ik door en verbeterde ik vervolgens.
 
+
+![Schermopname (2)](https://user-images.githubusercontent.com/112856021/198546457-6e258494-7915-4378-bc4a-709214b65bff.png)
+
+
 De iframe in mijn website had geen titel. Dit zorgde ervoor dat de iframe geen goeie beschrijving kreeg. Dit verbeterde ik doormiddel door een titel="titel" te plaatsen in mijn iframe.
 
 De lighthouse test zegt ook dat de heading elementen ​​niet in een sequentieel aflopende volgorde staan. Dit komt omdat ik een h4 in de heading heb geplaatst. Hierdoor kan er niveaus worden overgeslagen. Dit verbeter ik door de h4 een paragraaf te maken.
